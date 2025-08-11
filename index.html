@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAT Tech Hub - Drones, Cybersecurity & Coding</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <script src="script.js"></script>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <div class="logo-img"></div>
+                <span style="font-weight: 700; font-size: 1.2rem;">Tech Hub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h1>Welcome to GAT Tech Hub</h1>
+            <p>Pioneering the Future with Cutting-Edge Drones, Cybersecurity Solutions, Advanced Coding Services, and Creative Design</p>
+            <a href="#services" class="cta-button">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="services-container">
+            <h2 class="section-title slide-up">Our Premium Services</h2>
+            <div class="services-grid">
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-helicopter"></i>
+                    </div>
+                    <h3>Drone Technology</h3>
+                    <p>Advanced drone solutions for surveillance, photography, mapping, and delivery services. Custom-built drones with cutting-edge flight control systems and AI integration.</p>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <p>Comprehensive cybersecurity services including penetration testing, security audits, threat assessment, and implementation of robust security protocols for businesses.</p>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Custom Coding</h3>
+                    <p>Full-stack development, mobile applications, AI/ML solutions, and automation scripts. We build scalable, efficient solutions tailored to your specific business needs.</p>
+                </div>
+                <div class="service-card slide-up">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Graphics Design</h3>
+                    <p>Professional logo design, brand identity, digital artwork, marketing materials, and UI/UX design. We create visually stunning graphics that communicate your brand message effectively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <h2 class="section-title">About GAT Tech Hub</h2>
+            <p>At GAT Tech Hub, we are passionate about leveraging cutting-edge technology to solve real-world problems. Our expertise spans across four critical domains of modern technology and creative design.</p>
+            <p>Our drone division specializes in developing autonomous flight systems, advanced sensor integration, and custom UAV solutions for industries ranging from agriculture to security surveillance.</p>
+            <p>In cybersecurity, we protect businesses from evolving digital threats through comprehensive security assessments, implementation of advanced defense mechanisms, and ongoing monitoring services.</p>
+            <p>Our coding team delivers high-performance applications, AI-powered solutions, and automation tools that streamline operations and drive innovation for our clients across various industries.</p>
+            <p>Our graphics design studio creates compelling visual identities, stunning digital artwork, and professional marketing materials that help brands stand out in today's competitive marketplace.</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="blog-container">
+            <h2 class="section-title">Latest from Our Blog</h2>
+            <div class="blog-grid">
+                
+                <!-- Blog Post 1 -->
+                <article class="blog-card" onclick="openBlogModal(1)">
+                    <div class="blog-image">
+                        <i class="fas fa-helicopter"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 10, 2025</span>
+                            <span class="blog-category">Drone Technology</span>
+                        </div>
+                        <h3>The Future of Autonomous Drones: GAT Tech Hub's Revolutionary Approach</h3>
+                        <p class="blog-excerpt">Discover how GAT Tech Hub is pioneering the next generation of autonomous drone technology with AI-powered flight systems and advanced sensor integration...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" onclick="openBlogModal(2)">
+                    <div class="blog-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 8, 2025</span>
+                            <span class="blog-category">Cybersecurity</span>
+                        </div>
+                        <h3>Cybersecurity in 2025: Protecting Your Business from Emerging Threats</h3>
+                        <p class="blog-excerpt">Learn about the latest cybersecurity threats and how GAT Tech Hub's comprehensive security solutions can safeguard your business infrastructure...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" onclick="openBlogModal(3)">
+                    <div class="blog-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 5, 2025</span>
+                            <span class="blog-category">Custom Development</span>
+                        </div>
+                        <h3>Building Scalable Applications: Our Development Philosophy at GAT Tech Hub</h3>
+                        <p class="blog-excerpt">Explore our approach to creating robust, scalable applications using cutting-edge technologies and best practices in software development...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card" onclick="openBlogModal(4)">
+                    <div class="blog-image">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 3, 2025</span>
+                            <span class="blog-category">Design</span>
+                        </div>
+                        <h3>The Art of Digital Branding: Creating Memorable Visual Identities</h3>
+                        <p class="blog-excerpt">Discover how effective graphic design and branding can transform your business presence and connect with your target audience...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card" onclick="openBlogModal(5)">
+                    <div class="blog-image">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 1, 2025</span>
+                            <span class="blog-category">Company News</span>
+                        </div>
+                        <h3>GAT Tech Hub: Our Journey and Vision for the Future</h3>
+                        <p class="blog-excerpt">Learn about GAT Tech Hub's founding story, our mission to revolutionize technology solutions, and our ambitious plans for the future...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card" onclick="openBlogModal(6)">
+                    <div class="blog-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">July 28, 2025</span>
+                            <span class="blog-category">AI & Technology</span>
+                        </div>
+                        <h3>Artificial Intelligence Integration: Transforming Industries</h3>
+                        <p class="blog-excerpt">Explore how GAT Tech Hub integrates AI and machine learning into our solutions to create intelligent, adaptive systems for modern businesses...</p>
+                        <span class="read-more">
+                            Read More <i class="fas fa-arrow-right"></i>
+                        </span>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Modal -->
+    <div class="blog-modal" id="blogModal">
+        <div class="blog-modal-content">
+            <div class="blog-modal-header">
+                <button class="blog-close" onclick="closeBlogModal()">&times;</button>
+                <h2 id="modal-title">Blog Title</h2>
+                <div class="blog-modal-meta">
+                    <span id="modal-date">Date</span>
+                    <span id="modal-category">Category</span>
+                </div>
+            </div>
+            <div class="blog-modal-body" id="modal-content">
+                <!-- Blog content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us about your project requirements..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <div class="chatbot" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <h3>GAT Tech Support</h3>
+            <button class="chat-close" id="chatClose">&times;</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hello! I'm your GAT Tech Hub assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Type your message..." onkeypress="handleChatInput(event)">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 GAT Tech Hub. All rights reserved. | Innovating the Future of Technology</p>
+    </footer>  
+</body>
+</html>
